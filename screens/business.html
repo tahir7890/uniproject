@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ff6329">
+  <title>ParcelGo — Business</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/screens.css">
+  <style>.page{display:block;min-height:842px}</style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="../index.html#home" aria-label="ParcelGo home"><span class="brand-mark">▣</span><span>ParcelGo</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <nav class="main-nav" id="mainNav">
+        <a href="../index.html#home" data-route="home">Home</a>
+        <a href="../index.html#booking" data-route="booking">Send a Parcel</a>
+        <a href="../index.html#tracking" data-route="tracking">Track</a>
+        <a href="../index.html#business" data-route="business">Business</a>
+        <a href="../index.html#help" data-route="help">Help</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="login-link" href="../index.html#account">Log in</a>
+        <a class="btn btn-small" href="../index.html#booking">Get started</a>
+      </div>
+    </div>
+  </header>
+
+
+  <main>
+<section class="page active" id="business" data-page="business">
+      <div class="container inner-page simple-page"><p class="eyebrow">PARCELGO FOR BUSINESS</p><h1 class="page-title">Delivery solutions that grow with you.</h1><p class="page-subtitle">Reliable parcel services for shops, online sellers and growing teams.</p><a class="btn" href="#booking">Start shipping <span>→</span></a></div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner"><a class="footer-brand" href="../index.html#home">ParcelGo</a><span>Delivering trust, one parcel at a time.</span><small>© 2026 ParcelGo. All rights reserved.</small></div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

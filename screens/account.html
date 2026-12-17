@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ff6329">
+  <title>ParcelGo — Account</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/screens.css">
+  <style>.page{display:block;min-height:842px}</style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="../index.html#home" aria-label="ParcelGo home"><span class="brand-mark">▣</span><span>ParcelGo</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <nav class="main-nav" id="mainNav">
+        <a href="../index.html#home" data-route="home">Home</a>
+        <a href="../index.html#booking" data-route="booking">Send a Parcel</a>
+        <a href="../index.html#tracking" data-route="tracking">Track</a>
+        <a href="../index.html#business" data-route="business">Business</a>
+        <a href="../index.html#help" data-route="help">Help</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="login-link" href="../index.html#account">Log in</a>
+        <a class="btn btn-small" href="../index.html#booking">Get started</a>
+      </div>
+    </div>
+  </header>
+
+
+  <main>
+<section class="page active" id="account" data-page="account">
+      <div class="container inner-page">
+        <p class="eyebrow">MY ACCOUNT</p>
+        <h1 class="page-title">Account settings</h1>
+        <p class="page-subtitle">Manage your personal details, saved addresses and preferences.</p>
+        <div class="account-layout">
+          <aside class="panel profile-sidebar">
+            <div class="avatar profile-avatar">A</div>
+            <h2>Ayesha Malik</h2><p class="muted">ayesha.malik@email.com</p>
+            <span class="status-pill">VERIFIED ACCOUNT</span>
+            <div class="divider"></div>
+            <nav class="account-menu">
+              <a class="selected" href="#account" data-account-tab="Personal information">Personal information</a>
+              <a href="#account" data-account-tab="Saved addresses">Saved addresses</a>
+              <a href="#account" data-account-tab="Payment methods">Payment methods</a>
+              <a href="#account" data-account-tab="Notifications">Notifications</a>
+              <a href="#help" data-account-tab="Help & support">Help &amp; support</a>
+            </nav>
+          </aside>
+          <form class="panel account-form" id="accountForm">
+            <h2 id="accountPanelTitle">Personal information</h2>
+            <p class="muted">Update the information linked to your ParcelGo account.</p>
+            <div class="form-grid account-fields">
+              <label>Full name<input name="fullName" value="Ayesha Malik" required></label>
+              <label>Email address<input name="email" type="email" value="ayesha.malik@email.com" required></label>
+              <label>Phone number<input name="phone" value="+92 300 1234567"></label>
+              <label>Default city<input name="city" value="Lahore, Pakistan"></label>
+            </div>
+            <div class="divider"></div>
+            <h3>Account security</h3>
+            <p class="muted">Your account is protected with verified contact details.</p>
+            <div class="save-row"><button class="btn" type="submit">Save changes</button></div>
+            <p class="form-message" id="accountMessage" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner"><a class="footer-brand" href="../index.html#home">ParcelGo</a><span>Delivering trust, one parcel at a time.</span><small>© 2026 ParcelGo. All rights reserved.</small></div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

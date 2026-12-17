@@ -1,0 +1,7 @@
+/* Design tokens */
+:root {
+  --orange:#ff6329; --orange-dark:#ed531d; --ink:#141f30; --muted:#6e7a8c;
+  --bg:#f9f9fa; --line:#e3e8ed; --white:#fff; --pale:#fff2e8;
+  --green:#1f9e6b; --mint:#e6f7ee; --navy:#141f33;
+  --shadow:0 10px 30px rgba(20,31,48,.045);
+}

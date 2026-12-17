@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ff6329">
+  <title>ParcelGo — Parcel Delivery Made Simple</title>
+  <meta name="description" content="Book parcel pickups, track deliveries and manage shipments with ParcelGo.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/screens.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="#home" aria-label="ParcelGo home"><span class="brand-mark">▣</span><span>ParcelGo</span></a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-controls="mainNav" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="main-nav" id="mainNav">
+        <a href="#home" data-route="home">Home</a>
+        <a href="#booking" data-route="booking">Send a Parcel</a>
+        <a href="#tracking" data-route="tracking">Track</a>
+        <a href="#business" data-route="business">Business</a>
+        <a href="#help" data-route="help">Help</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="login-link" href="#account">Log in</a>
+        <a class="btn btn-small" href="#booking">Get started</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- PAGE 1: HOME -->
+    <section class="page active" id="home" data-page="home">
+      <div class="container">
+        <div class="hero">
+          <div class="hero-copy">
+            <p class="eyebrow">FAST · SAFE · RELIABLE DELIVERY</p>
+            <h1>Every parcel has<br>a place to go.</h1>
+            <p class="hero-description">Send packages across Pakistan with easy booking,<br class="desktop-break"> transparent pricing and real-time tracking.</p>
+            <div class="hero-actions">
+              <a class="btn" href="#booking">Send a parcel <span>→</span></a>
+              <a class="text-link" href="#tracking">Track a shipment <span>→</span></a>
+            </div>
+          </div>
+          <div class="hero-art" aria-label="Parcel delivery illustration">
+            <div class="art-orbit"></div>
+            <div class="parcel-box">
+              <div class="parcel-top"></div><div class="parcel-tape"></div>
+              <div class="parcel-label">PG<br>2048</div>
+            </div>
+            <div class="success-bubble">✓</div>
+            <span class="art-spark spark-one">✦</span><span class="art-spark spark-two">✦</span>
+          </div>
+        </div>
+
+        <div class="stats-card">
+          <div class="stat"><strong>24/7</strong><span>Parcel tracking</span></div>
+          <div class="stat"><strong>1,200+</strong><span>Delivery locations</span></div>
+          <div class="stat"><strong>99.2%</strong><span>On-time deliveries</span></div>
+          <div class="stat"><strong>Easy</strong><span>Online booking</span></div>
+        </div>
+
+        <section class="services-section">
+          <h2>Everything you need to deliver</h2>
+          <div class="service-grid">
+            <article class="service-card"><span class="service-number">01</span><div><h3>Book a pickup</h3><p>Schedule a courier from your doorstep.</p></div></article>
+            <article class="service-card"><span class="service-number">02</span><div><h3>Track in real time</h3><p>Know where your parcel is, anytime.</p></div></article>
+            <article class="service-card"><span class="service-number">03</span><div><h3>Deliver with care</h3><p>Reliable service from start to finish.</p></div></article>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- PAGE 2: BOOKING -->
+    <section class="page" id="booking" data-page="booking">
+      <div class="container inner-page">
+        <p class="eyebrow">SHIPMENT BOOKING</p>
+        <h1 class="page-title">Send a parcel</h1>
+        <p class="page-subtitle">Enter pickup and delivery details to get your parcel moving.</p>
+
+        <div class="steps">
+          <div class="step current"><span>1</span><b>Addresses</b></div><i></i>
+          <div class="step"><span>2</span><b>Package</b></div><i></i>
+          <div class="step"><span>3</span><b>Review &amp; pay</b></div>
+        </div>
+
+        <div class="booking-layout">
+          <form class="panel booking-form" id="bookingForm">
+            <h2>Pickup address</h2>
+            <p class="field-kicker">SENDER DETAILS</p>
+            <div class="form-grid">
+              <label>Full name<input name="senderName" placeholder="Ayesha Malik" required></label>
+              <label>Phone number<input name="senderPhone" placeholder="+92 300 1234567" required></label>
+              <label class="full">Pickup address<input name="pickupAddress" placeholder="House 24-B, Model Town, Lahore" required></label>
+              <label>City<input name="pickupCity" placeholder="Lahore" required></label>
+              <label>Postal code<input name="pickupPostal" placeholder="54700"></label>
+            </div>
+            <h2 class="delivery-heading">Delivery address</h2>
+            <div class="form-grid">
+              <label>Recipient name<input name="recipientName" placeholder="Recipient full name" required></label>
+              <label>Recipient phone<input name="recipientPhone" placeholder="+92 300 0000000" required></label>
+              <label class="full">Delivery address<input name="deliveryAddress" placeholder="Street, area, city" required></label>
+              <label>Delivery city<input name="deliveryCity" placeholder="Faisalabad" required></label>
+              <label>Postal code<input name="deliveryPostal" placeholder="38000"></label>
+            </div>
+            <button class="btn" type="submit">Continue to package <span>→</span></button>
+            <p class="form-message" id="bookingMessage" role="status"></p>
+          </form>
+
+          <aside class="panel summary-panel">
+            <h2>Booking summary</h2>
+            <p class="field-kicker">PICKUP → DELIVERY</p>
+            <strong class="route">Lahore <span>→</span> Faisalabad</strong>
+            <div class="summary-line"><span>Estimated delivery</span><b>2–3 business days</b></div>
+            <div class="summary-line price-line"><span>Estimated price</span><strong>Rs. 220</strong></div>
+            <p class="secure-note">✓ Secure booking · No hidden charges</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 3: TRACKING -->
+    <section class="page" id="tracking" data-page="tracking">
+      <div class="container inner-page">
+        <p class="eyebrow">PARCEL TRACKING</p>
+        <h1 class="page-title">Where is your parcel?</h1>
+        <p class="page-subtitle">Enter your tracking number to see the latest delivery status.</p>
+        <form class="panel tracking-search" id="trackingForm">
+          <label for="trackingNumber">TRACKING NUMBER</label>
+          <div class="tracking-controls"><input id="trackingNumber" placeholder="e.g. PG-2048-7619" required><button class="btn" type="submit">Track parcel <span>→</span></button></div>
+          <p class="form-message" id="trackingMessage" role="status"></p>
+        </form>
+
+        <h2 class="section-heading">Shipment overview</h2>
+        <div class="tracking-layout">
+          <article class="panel status-panel">
+            <span class="status-pill">IN TRANSIT</span>
+            <h2>Arriving today</h2>
+            <p class="muted">Estimated delivery by 4:30 PM</p>
+            <div class="divider"></div>
+            <div class="timeline">
+              <div class="timeline-item done"><span class="timeline-dot"></span><div><b>Parcel picked up</b><small>Lahore facility · 10:20 AM</small></div></div>
+              <div class="timeline-item active"><span class="timeline-dot"></span><div><b>In transit</b><small>On the way to Faisalabad · 1:15 PM</small></div></div>
+              <div class="timeline-item pending"><span class="timeline-dot"></span><div><b>Out for delivery</b><small>Pending</small></div></div>
+            </div>
+          </article>
+          <article class="panel map-panel">
+            <h2>Delivery route</h2>
+            <div class="map-graphic">
+              <div class="map-block block-a"></div><div class="map-block block-b"></div><div class="map-block block-c"></div><div class="map-block block-d"></div>
+              <div class="map-road road-a"></div><div class="map-road road-b"></div><div class="map-road road-c"></div>
+              <div class="route-line"></div><span class="map-pin origin">●</span><span class="map-pin destination">●</span>
+            </div>
+            <div class="map-labels"><b>LAHORE</b><b>FAISALABAD</b></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 4: SHIPMENT DETAILS -->
+    <section class="page" id="details" data-page="details">
+      <div class="container inner-page">
+        <p class="eyebrow">SHIPMENT DETAILS</p>
+        <h1 class="page-title">Your parcel is on its way</h1>
+        <p class="page-subtitle">A clear view of your delivery, courier and shipment information.</p>
+        <div class="status-hero">
+          <span class="status-pill">OUT FOR DELIVERY</span>
+          <h2>Your courier is nearby</h2>
+          <p>Please keep your phone handy. Your parcel should arrive shortly.</p>
+        </div>
+        <div class="details-layout">
+          <article class="panel journey-panel">
+            <h2>Delivery journey</h2>
+            <div class="journey-list">
+              <div class="journey-item complete"><span></span><div><b>Order confirmed</b><small>Today · 9:05 AM</small></div></div>
+              <div class="journey-item complete"><span></span><div><b>Parcel picked up</b><small>Today · 10:20 AM</small></div></div>
+              <div class="journey-item complete"><span></span><div><b>Reached local hub</b><small>Today · 1:15 PM</small></div></div>
+              <div class="journey-item current"><span></span><div><b>Out for delivery</b><small>Today · 3:45 PM</small></div></div>
+              <div class="journey-item pending"><span></span><div><b>Delivered</b><small>Pending</small></div></div>
+            </div>
+          </article>
+          <div class="details-side">
+            <article class="panel courier-panel">
+              <h2>Your delivery partner</h2>
+              <div class="courier">
+                <div class="avatar">RK</div><div><b>Rizwan Khan</b><small>ParcelGo delivery partner</small><span class="rating">4.9 ★</span></div>
+              </div>
+            </article>
+            <article class="panel shipment-meta">
+              <p class="field-kicker">TRACKING ID</p><strong>PG-2048-7619</strong>
+              <div class="divider"></div>
+              <div class="meta-route"><span>FROM · LAHORE</span><span>TO · FAISALABAD</span></div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 5: ACCOUNT -->
+    <section class="page" id="account" data-page="account">
+      <div class="container inner-page">
+        <p class="eyebrow">MY ACCOUNT</p>
+        <h1 class="page-title">Account settings</h1>
+        <p class="page-subtitle">Manage your personal details, saved addresses and preferences.</p>
+        <div class="account-layout">
+          <aside class="panel profile-sidebar">
+            <div class="avatar profile-avatar">A</div>
+            <h2>Ayesha Malik</h2><p class="muted">ayesha.malik@email.com</p>
+            <span class="status-pill">VERIFIED ACCOUNT</span>
+            <div class="divider"></div>
+            <nav class="account-menu">
+              <a class="selected" href="#account" data-account-tab="Personal information">Personal information</a>
+              <a href="#account" data-account-tab="Saved addresses">Saved addresses</a>
+              <a href="#account" data-account-tab="Payment methods">Payment methods</a>
+              <a href="#account" data-account-tab="Notifications">Notifications</a>
+              <a href="#help" data-account-tab="Help & support">Help &amp; support</a>
+            </nav>
+          </aside>
+          <form class="panel account-form" id="accountForm">
+            <h2 id="accountPanelTitle">Personal information</h2>
+            <p class="muted">Update the information linked to your ParcelGo account.</p>
+            <div class="form-grid account-fields">
+              <label>Full name<input name="fullName" value="Ayesha Malik" required></label>
+              <label>Email address<input name="email" type="email" value="ayesha.malik@email.com" required></label>
+              <label>Phone number<input name="phone" value="+92 300 1234567"></label>
+              <label>Default city<input name="city" value="Lahore, Pakistan"></label>
+            </div>
+            <div class="divider"></div>
+            <h3>Account security</h3>
+            <p class="muted">Your account is protected with verified contact details.</p>
+            <div class="save-row"><button class="btn" type="submit">Save changes</button></div>
+            <p class="form-message" id="accountMessage" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Small supporting pages for nav links -->
+    <section class="page" id="business" data-page="business">
+      <div class="container inner-page simple-page"><p class="eyebrow">PARCELGO FOR BUSINESS</p><h1 class="page-title">Delivery solutions that grow with you.</h1><p class="page-subtitle">Reliable parcel services for shops, online sellers and growing teams.</p><a class="btn" href="#booking">Start shipping <span>→</span></a></div>
+    </section>
+    <section class="page" id="help" data-page="help">
+      <div class="container inner-page simple-page"><p class="eyebrow">WE'RE HERE TO HELP</p><h1 class="page-title">How can we help?</h1><p class="page-subtitle">For shipment questions, use your tracking number or contact the ParcelGo support team.</p><div class="panel help-card"><h2>Need help with a parcel?</h2><p class="muted">Keep your tracking ID ready: PG-2048-7619.</p><a class="text-link" href="#tracking">Track a shipment →</a></div></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner"><a class="footer-brand" href="#home">ParcelGo</a><span>Delivering trust, one parcel at a time.</span><small>© 2026 ParcelGo. All rights reserved.</small></div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="js/main.js"></script>
+</body>
+</html>
